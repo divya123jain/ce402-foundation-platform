@@ -11,7 +11,7 @@ Web-based calculation platform and site design for the CE 402 group assignment (
 | Chitra Meena | B24068 |
 | Prince Solanki | B24088 |
 
-Live site: https://rohitjangra7370.github.io/ce402-foundation-platform/ (GitHub Pages, branch `main`, folder `/`)
+Live site: https://divya123jain.github.io/ce402-foundation-platform/ (GitHub Pages, branch `main`, folder `/`)
 
 ## Use it
 Open `index.html` in a browser (or `dist/standalone.html`, the same page in one file). No installation, no server, no sign-in; every calculation runs in the browser from the numbers typed into the forms.
